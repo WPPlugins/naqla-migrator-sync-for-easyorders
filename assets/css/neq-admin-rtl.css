@@ -1,0 +1,15 @@
+/* Naqla Migrator & Sync for EasyOrders — Arabic RTL Stylesheet */
+.neq-app[dir="rtl"] {
+	font-family: "Cairo", "Tajawal", Tahoma, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+	text-align: right;
+}
+
+.neq-app[dir="rtl"] .neq-table th,
+.neq-app[dir="rtl"] .neq-table td {
+	text-align: right;
+}
+
+.neq-app[dir="rtl"] .neq-toast-area {
+	right: auto;
+	left: 24px;
+}

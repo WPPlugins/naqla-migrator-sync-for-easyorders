@@ -1,0 +1,801 @@
+# Copyright (C) 2026 Ahmed Abdelhamed
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Naqla Migrator & Sync for EasyOrders 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/naqla-migrator-sync-for-easyorders\n"
+"Last-Translator: Ahmed Abdelhamed\n"
+"Language-Team: Ahmed Abdelhamed <https://ahmed-abdelhamed.com/>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-27T00:00:00+00:00\n"
+"X-Generator: naqla makepot\n"
+"X-Domain: naqla-migrator-sync-for-easyorders\n"
+
+#. Plugin Name of the plugin
+#: naqla-migrator-sync-for-easyorders.php includes/Admin/Views/layout.php:46 includes/Admin/Views/layout.php:98
+msgid "Naqla Migrator & Sync for EasyOrders"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: naqla-migrator-sync-for-easyorders.php
+msgid "https://ahmed-abdelhamed.com/naqla-for-easyorders"
+msgstr ""
+
+#. Description of the plugin
+#: naqla-migrator-sync-for-easyorders.php
+msgid "Migrate and live-sync your EasyOrders store to WooCommerce via the official API: products, variations, categories, orders, local WebP images, stock sync and SEO 301 redirects."
+msgstr ""
+
+#. Author of the plugin
+#: naqla-migrator-sync-for-easyorders.php
+msgid "Ahmed Abdelhamed"
+msgstr ""
+
+#. Author URI of the plugin
+#: naqla-migrator-sync-for-easyorders.php
+msgid "https://ahmed-abdelhamed.com/"
+msgstr ""
+
+#: includes/API/EasyOrdersClient.php:44
+msgid "Please enter your EasyOrders API Key first."
+msgstr ""
+
+#: includes/API/EasyOrdersClient.php:85
+msgid "Connected to EasyOrders API successfully!"
+msgstr ""
+
+#: includes/API/EasyOrdersClient.php:268
+msgid "EasyOrders API Key is missing."
+msgstr ""
+
+#: includes/API/EasyOrdersClient.php:327
+msgid "Invalid API Key or insufficient permissions in EasyOrders."
+msgstr ""
+
+#: includes/API/EasyOrdersClient.php:329
+msgid "EasyOrders API rate limit reached. Try reducing batch size."
+msgstr ""
+
+#: includes/Admin/AdminController.php:79
+msgid "Open Migrator"
+msgstr ""
+
+#: includes/Admin/AdminController.php:107
+msgid "Naqla for EasyOrders"
+msgstr ""
+
+#: includes/Admin/AdminController.php:108 includes/Admin/AdminController.php:129
+msgid "Naqla EasyOrders"
+msgstr ""
+
+#: includes/Admin/AdminController.php:117 includes/Admin/Views/layout.php:32
+msgid "Dashboard"
+msgstr ""
+
+#: includes/Admin/AdminController.php:118 includes/Admin/Views/layout.php:33
+msgid "Migration Wizard"
+msgstr ""
+
+#: includes/Admin/AdminController.php:119 includes/Admin/Views/layout.php:34
+msgid "Live Sync & Webhook"
+msgstr ""
+
+#: includes/Admin/AdminController.php:120 includes/Admin/Views/layout.php:35
+msgid "SEO 301 Redirects"
+msgstr ""
+
+#: includes/Admin/AdminController.php:121 includes/Admin/Views/layout.php:36
+msgid "Batches & Rollback"
+msgstr ""
+
+#: includes/Admin/AdminController.php:122 includes/Admin/Views/layout.php:37
+msgid "Settings & Tools"
+msgstr ""
+
+#: includes/Admin/AdminController.php:163
+msgid "Testing connection..."
+msgstr ""
+
+#: includes/Admin/AdminController.php:164
+msgid "Running..."
+msgstr ""
+
+#: includes/Admin/AdminController.php:165
+msgid "Migrating batch..."
+msgstr ""
+
+#: includes/Admin/AdminController.php:166
+msgid "Migration completed successfully!"
+msgstr ""
+
+#: includes/Admin/AdminController.php:167 includes/Admin/AdminController.php:403
+msgid "Settings saved successfully."
+msgstr ""
+
+#: includes/Admin/AdminController.php:168
+msgid "Copied to clipboard!"
+msgstr ""
+
+#: includes/Admin/AdminController.php:169
+msgid "Something went wrong. Please check logs."
+msgstr ""
+
+#: includes/Admin/AdminController.php:170
+msgid "Are you sure you want to roll back and permanently delete all items created in this batch?"
+msgstr ""
+
+#: includes/Admin/AdminController.php:171
+msgid "Are you sure you want to clear all migration logs?"
+msgstr ""
+
+#: includes/Admin/AdminController.php:182 includes/Admin/AdminController.php:210
+msgid "You do not have permission to access this page."
+msgstr ""
+
+#: includes/Admin/AdminController.php:215
+msgid "Invalid security token."
+msgstr ""
+
+#: includes/Admin/AdminController.php:271 includes/Admin/AdminController.php:300 includes/Admin/AdminController.php:316 includes/Admin/AdminController.php:334 includes/Admin/AdminController.php:347 includes/Admin/AdminController.php:361 includes/Admin/AdminController.php:378 includes/Admin/AdminController.php:388 includes/Admin/AdminController.php:412 includes/Admin/AdminController.php:422 includes/Admin/AdminController.php:438
+msgid "Permission denied."
+msgstr ""
+
+#: includes/Admin/AdminController.php:355
+msgid "Invalid batch ID."
+msgstr ""
+
+#: includes/Admin/AdminController.php:370
+msgid "Redirect saved successfully."
+msgstr ""
+
+#: includes/Admin/AdminController.php:372
+msgid "Please enter a valid source path and target URL."
+msgstr ""
+
+#: includes/Admin/AdminController.php:395
+msgid "Invalid settings payload."
+msgstr ""
+
+#: includes/Admin/AdminController.php:416
+msgid "Webhook secret regenerated."
+msgstr ""
+
+#: includes/Admin/AdminController.php:444
+msgid "Migration logs cleared successfully."
+msgstr ""
+
+#: includes/Admin/Views/layout.php:49
+msgid "Direct API Migration, Live Stock & Orders Sync, WebP Images & SEO 301 Redirects for WooCommerce"
+msgstr ""
+
+#: includes/Admin/Views/layout.php:56
+msgid "API Connected"
+msgstr ""
+
+#: includes/Admin/Views/layout.php:56
+msgid "Not Connected"
+msgstr ""
+
+#: includes/Admin/Views/layout.php:60
+msgid "Start Migration"
+msgstr ""
+
+#: includes/Admin/Views/layout.php:67
+msgid "WooCommerce is not active!"
+msgstr ""
+
+#: includes/Admin/Views/layout.php:68
+msgid "Please install and activate WooCommerce to import products, variations, categories, and orders."
+msgstr ""
+
+#: includes/Admin/Views/layout.php:99
+msgid "Built by"
+msgstr ""
+
+#: includes/Admin/Views/layout.php:103
+msgid "Official Guide & Documentation"
+msgstr ""
+
+#: includes/Admin/Views/tab-dashboard.php:16
+msgid "Never"
+msgstr ""
+
+#: includes/Admin/Views/tab-dashboard.php:20
+msgid "Migrated Products"
+msgstr ""
+
+#: includes/Admin/Views/tab-dashboard.php:22
+msgid "Variations"
+msgstr ""
+
+#: includes/Admin/Views/tab-dashboard.php:26
+msgid "Categories & Orders"
+msgstr ""
+
+#: includes/Admin/Views/tab-dashboard.php:28
+msgid "Categories"
+msgstr ""
+
+#: includes/Admin/Views/tab-dashboard.php:32
+msgid "Active 301 Redirects"
+msgstr ""
+
+#: includes/Admin/Views/tab-dashboard.php:34
+msgid "Saved SEO Visits"
+msgstr ""
+
+#: includes/Admin/Views/tab-dashboard.php:38
+msgid "Live Sync Status"
+msgstr ""
+
+#: includes/Admin/Views/tab-dashboard.php:41
+msgid "Active"
+msgstr ""
+
+#: includes/Admin/Views/tab-dashboard.php:43
+msgid "Paused"
+msgstr ""
+
+#: includes/Admin/Views/tab-dashboard.php:46
+msgid "Last Sync"
+msgstr ""
+
+#: includes/Admin/Views/tab-dashboard.php:53
+msgid "Step 1: Connect Your EasyOrders Store"
+msgstr ""
+
+#: includes/Admin/Views/tab-dashboard.php:54
+msgid "Official REST API"
+msgstr ""
+
+#: includes/Admin/Views/tab-dashboard.php:57
+msgid "Generate an API Key from your EasyOrders dashboard (External Apps / API Keys) with products:read, categories:read, and orders:read permissions, then paste it below."
+msgstr ""
+
+#: includes/Admin/Views/tab-dashboard.php:61
+msgid "EasyOrders API Key"
+msgstr ""
+
+#: includes/Admin/Views/tab-dashboard.php:67
+msgid "Old EasyOrders Store URL (For 301 SEO)"
+msgstr ""
+
+#: includes/Admin/Views/tab-dashboard.php:72
+msgid "Store Currency"
+msgstr ""
+
+#: includes/Admin/Views/tab-dashboard.php:83
+msgid "Save & Test Connection"
+msgstr ""
+
+#: includes/Admin/Views/tab-dashboard.php:86
+msgid "Save Credentials"
+msgstr ""
+
+#: includes/Admin/Views/tab-dashboard.php:96
+msgid "Quick Migration Checklist"
+msgstr ""
+
+#: includes/Admin/Views/tab-dashboard.php:101
+msgid "Connect via API Key"
+msgstr ""
+
+#: includes/Admin/Views/tab-dashboard.php:102
+msgid "No CSV cleanup or Excel encoding headaches. Pull live data directly."
+msgstr ""
+
+#: includes/Admin/Views/tab-dashboard.php:105
+msgid "Run Safe Dry-Run (10 Products)"
+msgstr ""
+
+#: includes/Admin/Views/tab-dashboard.php:106
+msgid "Verify Arabic titles, variations, WebP images, and prices first. Undo anytime with 1-Click Rollback."
+msgstr ""
+
+#: includes/Admin/Views/tab-dashboard.php:109
+msgid "Full Catalog & Orders Import"
+msgstr ""
+
+#: includes/Admin/Views/tab-dashboard.php:110
+msgid "Timeout-proof batch runner imports Categories, Variable Products, and Historical Orders (HPOS)."
+msgstr ""
+
+#: includes/Admin/Views/tab-dashboard.php:113
+msgid "Keep 301 Redirects & Live Sync Enabled"
+msgstr ""
+
+#: includes/Admin/Views/tab-dashboard.php:114
+msgid "Protect Google rankings and optionally sync stock & new EasyOrders landing-page orders in real time."
+msgstr ""
+
+#: includes/Admin/Views/tab-dashboard.php:120
+msgid "Go to Migration Wizard"
+msgstr ""
+
+#: includes/Admin/Views/tab-dashboard.php:123
+msgid "Run Live Sync Now"
+msgstr ""
+
+#: includes/Admin/Views/tab-logs.php:33
+msgid "Migration Batches & One-Click Rollback"
+msgstr ""
+
+#: includes/Admin/Views/tab-logs.php:39
+msgid "No migration batches executed yet."
+msgstr ""
+
+#: includes/Admin/Views/tab-logs.php:47 includes/Admin/Views/tab-redirects.php:98
+msgid "Type"
+msgstr ""
+
+#: includes/Admin/Views/tab-logs.php:48
+msgid "Status"
+msgstr ""
+
+#: includes/Admin/Views/tab-logs.php:49
+msgid "Created / Updated / Failed"
+msgstr ""
+
+#: includes/Admin/Views/tab-logs.php:50
+msgid "Started At (UTC)"
+msgstr ""
+
+#: includes/Admin/Views/tab-logs.php:51
+msgid "Rollback"
+msgstr ""
+
+#: includes/Admin/Views/tab-logs.php:61
+msgid "Dry Run"
+msgstr ""
+
+#: includes/Admin/Views/tab-logs.php:74
+msgid "Rollback Batch"
+msgstr ""
+
+#: includes/Admin/Views/tab-logs.php:77
+msgid "Rolled Back"
+msgstr ""
+
+#: includes/Admin/Views/tab-logs.php:90
+msgid "Recent Migration & Sync Logs"
+msgstr ""
+
+#: includes/Admin/Views/tab-logs.php:92
+msgid "Export Logs CSV"
+msgstr ""
+
+#: includes/Admin/Views/tab-logs.php:93
+msgid "Clear Logs"
+msgstr ""
+
+#: includes/Admin/Views/tab-logs.php:98
+msgid "No log entries yet."
+msgstr ""
+
+#: includes/Admin/Views/tab-logs.php:104
+msgid "Level"
+msgstr ""
+
+#: includes/Admin/Views/tab-logs.php:105
+msgid "Entity"
+msgstr ""
+
+#: includes/Admin/Views/tab-logs.php:106
+msgid "Message"
+msgstr ""
+
+#: includes/Admin/Views/tab-logs.php:107
+msgid "Time (UTC)"
+msgstr ""
+
+#: includes/Admin/Views/tab-migrate.php:19
+msgid "EasyOrders One-Click Migration Wizard"
+msgstr ""
+
+#: includes/Admin/Views/tab-migrate.php:20
+msgid "Timeout-Safe Batches"
+msgstr ""
+
+#: includes/Admin/Views/tab-migrate.php:23
+msgid "Choose what you want to migrate from EasyOrders. For best results, migrate Categories first, then Products & Variations, then Historical Orders."
+msgstr ""
+
+#: includes/Admin/Views/tab-migrate.php:29
+msgid "1. Categories"
+msgstr ""
+
+#: includes/Admin/Views/tab-migrate.php:30
+msgid "Import category tree, Arabic slugs, descriptions, thumbnails & 301 redirects."
+msgstr ""
+
+#: includes/Admin/Views/tab-migrate.php:37
+msgid "2. Products & Variations"
+msgstr ""
+
+#: includes/Admin/Views/tab-migrate.php:38
+msgid "Simple & Variable products, colors/sizes, SKUs, sale prices, stock, local WebP images & 301 redirects."
+msgstr ""
+
+#: includes/Admin/Views/tab-migrate.php:45
+msgid "3. Historical Orders & Customers (HPOS)"
+msgstr ""
+
+#: includes/Admin/Views/tab-migrate.php:46
+msgid "Import orders, customer phone/address, Egyptian governorates, shipping costs & original dates."
+msgstr ""
+
+#: includes/Admin/Views/tab-migrate.php:54
+msgid "Dry Run Mode (Test with first 10 items only — safe to roll back anytime)"
+msgstr ""
+
+#: includes/Admin/Views/tab-migrate.php:60
+msgid "Start Migration Now"
+msgstr ""
+
+#: includes/Admin/Views/tab-migrate.php:63
+msgid "Stop After Current Batch"
+msgstr ""
+
+#: includes/Admin/Views/tab-migrate.php:69
+msgid "Preparing migration..."
+msgstr ""
+
+#: includes/Admin/Views/tab-migrate.php:76
+msgid "Created"
+msgstr ""
+
+#: includes/Admin/Views/tab-migrate.php:77
+msgid "Updated"
+msgstr ""
+
+#: includes/Admin/Views/tab-migrate.php:78
+msgid "Skipped"
+msgstr ""
+
+#: includes/Admin/Views/tab-migrate.php:79
+msgid "Failed"
+msgstr ""
+
+#: includes/Admin/Views/tab-migrate.php:87
+msgid "Import Behavior & Image Optimization"
+msgstr ""
+
+#: includes/Admin/Views/tab-migrate.php:93
+msgid "Batch Size (Items per Request)"
+msgstr ""
+
+#: includes/Admin/Views/tab-migrate.php:98
+msgid "Imported Product Status"
+msgstr ""
+
+#: includes/Admin/Views/tab-migrate.php:100
+msgid "Published (Live Immediately)"
+msgstr ""
+
+#: includes/Admin/Views/tab-migrate.php:101
+msgid "Draft (Review Before Publishing)"
+msgstr ""
+
+#: includes/Admin/Views/tab-migrate.php:102
+msgid "Pending Review"
+msgstr ""
+
+#: includes/Admin/Views/tab-migrate.php:110
+msgid "Update existing mapped products instead of duplicating"
+msgstr ""
+
+#: includes/Admin/Views/tab-migrate.php:114
+msgid "Download product images locally to WordPress Media Library"
+msgstr ""
+
+#: includes/Admin/Views/tab-migrate.php:118
+msgid "Auto-convert downloaded images to lightweight WebP format"
+msgstr ""
+
+#: includes/Admin/Views/tab-migrate.php:122
+msgid "Automatically build WooCommerce Variable Products & Variations"
+msgstr ""
+
+#: includes/Admin/Views/tab-migrate.php:126
+msgid "Auto-generate 301 SEO Redirects for all imported URLs"
+msgstr ""
+
+#: includes/Admin/Views/tab-migrate.php:130
+msgid "Save Import Options"
+msgstr ""
+
+#: includes/Admin/Views/tab-redirects.php:25
+msgid "Add Manual 301 Redirect"
+msgstr ""
+
+#: includes/Admin/Views/tab-redirects.php:30
+msgid "Old EasyOrders Path"
+msgstr ""
+
+#: includes/Admin/Views/tab-redirects.php:34
+msgid "New WooCommerce Target URL"
+msgstr ""
+
+#: includes/Admin/Views/tab-redirects.php:38
+msgid "HTTP Redirect Code"
+msgstr ""
+
+#: includes/Admin/Views/tab-redirects.php:40
+msgid "Permanent (Best for SEO)"
+msgstr ""
+
+#: includes/Admin/Views/tab-redirects.php:41
+msgid "Temporary"
+msgstr ""
+
+#: includes/Admin/Views/tab-redirects.php:44
+msgid "Add Redirect Rule"
+msgstr ""
+
+#: includes/Admin/Views/tab-redirects.php:50
+msgid "Redirect Engine & Export"
+msgstr ""
+
+#: includes/Admin/Views/tab-redirects.php:57
+msgid "Enable Built-in 301 Redirect Engine"
+msgstr ""
+
+#: includes/Admin/Views/tab-redirects.php:63
+msgid "EasyOrders Product Path Prefix"
+msgstr ""
+
+#: includes/Admin/Views/tab-redirects.php:67
+msgid "EasyOrders Category Path Prefix"
+msgstr ""
+
+#: includes/Admin/Views/tab-redirects.php:73
+msgid "Save Redirect Settings"
+msgstr ""
+
+#: includes/Admin/Views/tab-redirects.php:74
+msgid "Export for Rank Math"
+msgstr ""
+
+#: includes/Admin/Views/tab-redirects.php:75
+msgid "Export Standard CSV"
+msgstr ""
+
+#: includes/Admin/Views/tab-redirects.php:83
+msgid "Active 301 Redirects Table"
+msgstr ""
+
+#: includes/Admin/Views/tab-redirects.php:89
+msgid "No redirects recorded yet. Run a migration or add a manual rule above."
+msgstr ""
+
+#: includes/Admin/Views/tab-redirects.php:96
+msgid "Old Path"
+msgstr ""
+
+#: includes/Admin/Views/tab-redirects.php:97
+msgid "New WooCommerce URL"
+msgstr ""
+
+#: includes/Admin/Views/tab-redirects.php:99
+msgid "Hits"
+msgstr ""
+
+#: includes/Admin/Views/tab-redirects.php:100
+msgid "Action"
+msgstr ""
+
+#: includes/Admin/Views/tab-redirects.php:112
+msgid "Delete"
+msgstr ""
+
+#: includes/Admin/Views/tab-settings.php:23
+msgid "Interface, Language & Cleanup"
+msgstr ""
+
+#: includes/Admin/Views/tab-settings.php:29
+msgid "Plugin Interface Language"
+msgstr ""
+
+#: includes/Admin/Views/tab-settings.php:32
+msgid "Auto (Follow WordPress Locale)"
+msgstr ""
+
+#: includes/Admin/Views/tab-settings.php:38
+msgid "Dashboard Theme"
+msgstr ""
+
+#: includes/Admin/Views/tab-settings.php:40
+msgid "Light Mode"
+msgstr ""
+
+#: includes/Admin/Views/tab-settings.php:41
+msgid "Dark Mode"
+msgstr ""
+
+#: includes/Admin/Views/tab-settings.php:47
+msgid "Default Order Country Code"
+msgstr ""
+
+#: includes/Admin/Views/tab-settings.php:54
+msgid "Delete all plugin tables and settings permanently when uninstalling"
+msgstr ""
+
+#: includes/Admin/Views/tab-settings.php:58
+msgid "Save Settings"
+msgstr ""
+
+#: includes/Admin/Views/tab-settings.php:64
+msgid "EasyOrders -> WooCommerce Order Status Map"
+msgstr ""
+
+#: includes/Admin/Views/tab-settings.php:80
+msgid "Save Status Map"
+msgstr ""
+
+#: includes/Admin/Views/tab-settings.php:87
+msgid "Config Backup & WP-CLI Automation"
+msgstr ""
+
+#: includes/Admin/Views/tab-settings.php:91
+msgid "Export Settings JSON"
+msgstr ""
+
+#: includes/Admin/Views/tab-settings.php:95
+msgid "Import Settings JSON"
+msgstr ""
+
+#: includes/Admin/Views/tab-settings.php:98
+msgid "Import JSON"
+msgstr ""
+
+#: includes/Admin/Views/tab-sync.php:23
+msgid "Scheduled Live Sync (EasyOrders <-> WooCommerce)"
+msgstr ""
+
+#: includes/Admin/Views/tab-sync.php:24
+msgid "Sync Now"
+msgstr ""
+
+#: includes/Admin/Views/tab-sync.php:27
+msgid "Keep running EasyOrders COD landing pages alongside your WooCommerce brand store while synchronizing inventory, prices, and incoming orders automatically."
+msgstr ""
+
+#: includes/Admin/Views/tab-sync.php:33
+msgid "Enable Automated Scheduled Sync"
+msgstr ""
+
+#: includes/Admin/Views/tab-sync.php:38
+msgid "Sync Interval"
+msgstr ""
+
+#: includes/Admin/Views/tab-sync.php:40
+msgid "Every 15 Minutes"
+msgstr ""
+
+#: includes/Admin/Views/tab-sync.php:41
+msgid "Every 30 Minutes"
+msgstr ""
+
+#: includes/Admin/Views/tab-sync.php:42
+msgid "Every Hour"
+msgstr ""
+
+#: includes/Admin/Views/tab-sync.php:43
+msgid "Twice Daily"
+msgstr ""
+
+#: includes/Admin/Views/tab-sync.php:44
+msgid "Once Daily"
+msgstr ""
+
+#: includes/Admin/Views/tab-sync.php:51
+msgid "Sync stock quantities from EasyOrders -> WooCommerce"
+msgstr ""
+
+#: includes/Admin/Views/tab-sync.php:55
+msgid "Sync regular & sale prices from EasyOrders -> WooCommerce"
+msgstr ""
+
+#: includes/Admin/Views/tab-sync.php:59
+msgid "Pull new EasyOrders orders automatically into WooCommerce (HPOS)"
+msgstr ""
+
+#: includes/Admin/Views/tab-sync.php:63
+msgid "Two-Way Stock Push: Update EasyOrders stock whenever a WooCommerce order sells"
+msgstr ""
+
+#: includes/Admin/Views/tab-sync.php:67
+msgid "Save Sync Settings"
+msgstr ""
+
+#: includes/Admin/Views/tab-sync.php:73
+msgid "Real-Time Inbound Order Webhook"
+msgstr ""
+
+#: includes/Admin/Views/tab-sync.php:74
+msgid "Instant Push"
+msgstr ""
+
+#: includes/Admin/Views/tab-sync.php:77
+msgid "Add this Webhook URL inside EasyOrders -> Settings -> Webhooks so every new landing-page order appears inside WooCommerce within seconds."
+msgstr ""
+
+#: includes/Admin/Views/tab-sync.php:83
+msgid "Enable Incoming EasyOrders Webhook Listener"
+msgstr ""
+
+#: includes/Admin/Views/tab-sync.php:88
+msgid "Webhook Endpoint URL"
+msgstr ""
+
+#: includes/Admin/Views/tab-sync.php:91 includes/Admin/Views/tab-sync.php:99
+msgid "Copy"
+msgstr ""
+
+#: includes/Admin/Views/tab-sync.php:96
+msgid "Webhook Secret Header (`secret` or `X-Naqla-Secret`)"
+msgstr ""
+
+#: includes/Admin/Views/tab-sync.php:100
+msgid "Regenerate"
+msgstr ""
+
+#: includes/Admin/Views/tab-sync.php:104
+msgid "Save Webhook State"
+msgstr ""
+
+#: includes/Core/Settings.php:186
+msgid "Invalid JSON configuration file."
+msgstr ""
+
+#: includes/Core/Settings.php:196
+msgid "Settings imported successfully."
+msgstr ""
+
+#: includes/Migrator/MigrationEngine.php:39
+msgid "WooCommerce must be installed and active before starting migration."
+msgstr ""
+
+#: includes/Migrator/MigrationEngine.php:98 includes/Sync/SyncManager.php:99
+msgid "WooCommerce is not active."
+msgstr ""
+
+#: includes/Migrator/MigrationEngine.php:539
+msgid "Status synced from EasyOrders."
+msgstr ""
+
+#: includes/Migrator/MigrationEngine.php:553
+msgid "EasyOrders Customer"
+msgstr ""
+
+#: includes/Migrator/MigrationEngine.php:606
+msgid "EasyOrders Item"
+msgstr ""
+
+#: includes/Migrator/MigrationEngine.php:619
+msgid "EasyOrders Shipping"
+msgstr ""
+
+#: includes/Migrator/MigrationEngine.php:627
+msgid "Cash on Delivery (EasyOrders)"
+msgstr ""
+
+#. translators: %s: EasyOrders order number.
+#: includes/Migrator/MigrationEngine.php:660
+#, php-format
+msgid "Imported from EasyOrders (Order #%s) via Naqla."
+msgstr ""
+
+#: includes/Sync/SyncManager.php:56
+msgid "Every 15 Minutes (Naqla EasyOrders)"
+msgstr ""
+
+#: includes/Sync/SyncManager.php:60
+msgid "Every 30 Minutes (Naqla EasyOrders)"
+msgstr ""
+
+#: includes/Sync/SyncManager.php:202
+msgid "Live synchronization completed successfully."
+msgstr ""
